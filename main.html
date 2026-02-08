@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-black">
+    <section class="max-w-md min-h-screen mx-auto bg-white">
+        <header>
+            <div class="flex justify-between items-center p-8">
+                <div>
+                    <h1 class="font-bold text-2xl">$ <span id="main-bln">4500</span></h1>
+                    <p class="text-gray-400">Available balance</p>
+                </div>
+                <button class="btn border-t-neutral-200">Log out</button>
+            </div>
+        </header>
+        <section>
+            <div class="p-5 space-y-2">
+                <h1 class="text-2xl font-bold">🔥 Welcome to Payooo!</h1>
+                <p>Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+            </div>
+            <div class="grid grid-cols-3 p-5 gap-3">
+                <div id="add-money-box" class="p-5 rounded-md shadow-lg bg-slate-200 cursor-pointer">
+                    <img class="mx-auto" src="assets/wallet1.png" alt="">
+                    <p class="mx-auto text-gray-400">Add money</p>
+                </div>
+                <div id="cashout-box" class="p-5 rounded-md shadow-lg bg-slate-200 cursor-pointer">
+                    <img class="mx-auto" src="assets/wallet1.png" alt="">
+                    <p class="text-center text-gray-400">cash out</p>
+                </div>
+                <div class="p-5 rounded-md shadow-lg bg-slate-200">
+                    <img class="mx-auto" src="assets/wallet1.png" alt="">
+                    <p class="mx-auto text-gray-400">Add money</p>
+                </div>
+                <div class="p-5 rounded-md shadow-lg bg-slate-200">
+                    <img class="mx-auto" src="assets/wallet1.png" alt="">
+                    <p class="mx-auto text-gray-400">Add money</p>
+                </div>
+                <div class="p-5 rounded-md shadow-lg bg-slate-200">
+                    <img class="mx-auto" src="assets/wallet1.png" alt="">
+                    <p class="mx-auto text-gray-400">Add money</p>
+                </div>
+                <div class="p-5 rounded-md shadow-lg bg-slate-200">
+                    <img class="mx-auto" src="assets/wallet1.png" alt="">
+                    <p class="mx-auto text-gray-400">Add money</p>
+                </div>
+            </div>
+        </section>
+        <section id="addmoneysec" class="">
+            <h1 class="p-6">Add Money</h1>
+            <div class="card-body">
+                <fieldset class="fieldset bg-slate-200 rounded-lg p-8">
+                    <label class="label">select a method</label>
+                    <select class="select select-ghos">
+                        <option disabled selected>Pick a method</option>
+                        <option>bkash</option>
+                        <option>nagad</option>
+                        <option>cellfin</option>
+                    </select>
+                    <label class="label">bank account number</label>
+                    <input id="acc-num" value="01614183531" type="number" class="input"
+                        placeholder="Enter account number" />
+                    <label class="label">amount number</label>
+                    <input id="amnt-num" type="number" class="input"
+                        placeholder="Enter amount number" />
+                    <label class="label">Password</label>
+                    <input id="pin-num-2" value="1234" type="number" class="input" placeholder="Enter your pin" />
+                    <div><a class="link link-hover">Forgot password?</a></div>
+                    <button id="login-add-money" class=" ml-15 btn rounded-lg font-bold btn-info mt-4 w-50">Add money</button>
+                </fieldset>
+            </div>
+        </section>
+
+         <section id="cashoutsec" class="mt-10">
+            <h1 class="p-6">Cash out</h1>
+            <div class="card-body">
+                <fieldset class="fieldset bg-slate-200 rounded-lg p-8">
+                    <label class="label">Agent number</label>
+                    <input id="agnt-num" value="01614183531" type="number" class="input"
+                        placeholder="Enter agent number"/>
+                    <label class="label">amount</label>
+                    <input id="amnt-num-2" type="number" class="input"
+                        placeholder="Enter amount number" />
+                    <label class="label">Password</label>
+                    <input id="pin-num-3" value="1234" type="number" class="input" placeholder="Enter your pin" />
+                    <div><a class="link link-hover">Forgot password?</a></div>
+                    <button id="login-cash-out" class=" ml-15 btn rounded-lg font-bold btn-info mt-4 w-50">Cash out</button>
+                </fieldset>
+            </div>
+        </section>
+
+    </section>
+    <script src="js/cashout.js"></script>
+    <script src="js/addmoney.js"></script>
+    <script src="js/addcash.js"></script>
+</body>
+
+</html>

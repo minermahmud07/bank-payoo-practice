@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-black">
+    <section class="max-w-md min-h-screen mx-auto bg-white">
+        <div class="hero bg-base-200 min-h-screen">
+            <div class="hero-content flex-col lg:flex-row-reverse">
+                <div class="card bg-base-100 w-full shrink-0 shadow-2xl">
+                    <div class="card-body">
+                        <fieldset class="fieldset">
+                            <label class="label">Mobile number</label>
+                            <input id="phone-num" value="01614183531" type="number" class="input" placeholder="Enter mobile number"/>
+                            <label class="label">Password</label>
+                            <input id="pin-num" value="1234" type="number" class="input" placeholder="Enter your pin"/>
+                            <div><a class="link link-hover">Forgot password?</a></div>
+                            <button id="login-btn" class="btn rounded-lg font-bold btn-info mt-4">Login</button>
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/login.js"></script>
+</body>
+
+</html>
